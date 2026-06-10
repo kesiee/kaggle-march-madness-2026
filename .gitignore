@@ -1,0 +1,35 @@
+# Raw competition data (downloadable from Kaggle)
+*.zip
+data/M*.csv
+data/W*.csv
+data/Cities.csv
+data/Conferences.csv
+data/SeasonsDayZero.csv
+data/SampleSubmission*.csv
+
+# Keep derived artifacts: dynamic_ratings_*.csv, cluster_meta.json
+!data/dynamic_ratings_*.csv
+!data/cluster_meta.json
+
+# Claude tooling artifacts
+.claude-flow/
+.swarm/
+.hive-mind/
+memory/claude-flow-data.json
+.mcp.json
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
